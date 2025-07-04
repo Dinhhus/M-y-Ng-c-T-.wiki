@@ -20,14 +20,14 @@ B12 - Z1CCW
 
 
 
-A9 - Switch X
+A9 - Switch Y
 
-C6 - Y
+C6 - NA
 
 C7 - Z
 
-A10 - Y1
+A10 - Z1
 
-A15 - Z1
+A15 - 
 
 
